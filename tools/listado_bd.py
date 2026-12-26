@@ -128,7 +128,7 @@ def aventura(raw, org):
     L.pon(p["nombres"], 2 * d.n_obj, "2", "", "palabras_de_objetos", "===== EL NOMBRE Y EL ADJETIVO DE CADA OBJETO =====")
     L.pon(p["pesos"], d.n_obj, "b", "", "pesos", "===== LO QUE PESA: bit 6, guarda cosas; bit 7, se puede poner =====")
     if "extra" in p:
-        L.pon(p["extra"], 2 * d.n_obj, "2", "\n".join("%d: %s" % (k, ", ".join("la %d" % b for b in range(16) if L.m[p["extra"] + 2 * k] << 8 & 1 << b or L.m[p["extra"] + 2 * k + 1] & 1 << b))
+        L.pon(p["extra"], 2 * d.n_obj, "2", "\n".join("%d: %s" % (k, ", ".join("la %d" % b for b in range(16) if (L.m[p["extra"] + 2 * k] | L.m[p["extra"] + 2 * k + 1] << 8) >> b & 1))
               for k in range(d.n_obj) if L.m[p["extra"] + 2 * k] or L.m[p["extra"] + 2 * k + 1]), "clases_de_objetos", "===== LAS DIECISEIS CLASES DE CADA OBJETO, que pone el autor y mira HASAT (solo en la version 2) =====")
     L.pon(p["procesos"], 2 * d.n_pro, "w", "donde empieza cada uno", "procesos", "===== LOS PROCESOS =====")
     des = d.ordenes()

@@ -85,7 +85,7 @@ L 0xb299 o_exit Sale del proceso 0: con cero se apaga el juego, y con otra cosa 
 L 0xb29f dice_y_acaba El mensaje del sistema L, y se acaba
 L 0xb2a6 o_done Acaba el proceso
 L 0xb2ae o_ok "Vale", y acaba
-L 0xb2b2 o_anykey Llama a lo que ha dejado en 0xC862 el ultimo fichero de la cinta: "pulsa una tecla" y borra la ventana
+L 0xb2b2 o_anykey Escribe el mensaje del sistema 16 y espera una tecla
 L 0xb2c8 o_cls Borra la ventana
 L 0xb2d0 o_dropall Deja todo
 L 0xb2e8 o_autog Coge lo que nombra la orden

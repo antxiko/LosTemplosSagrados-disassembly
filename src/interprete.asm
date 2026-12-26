@@ -501,7 +501,7 @@ o_done:		; Acaba el proceso
 o_ok:		; "Vale", y acaba
 	ld l,00fh		;b2ae
 	jr dice_y_acaba_1		;b2b0
-o_anykey:		; Llama a lo que ha dejado en 0xC862 el ultimo fichero de la cinta: "pulsa una tecla" y borra la ventana
+o_anykey:		; Escribe el mensaje del sistema 16 y espera una tecla
 	push bc			;b2b2
 	call pulsa_una_tecla		;b2b3   ; el parche: 0xC862 en la primera parte, 0xC3A9 en la segunda
 	pop bc			;b2b6

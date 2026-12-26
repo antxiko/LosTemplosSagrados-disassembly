@@ -2735,44 +2735,44 @@ DATA_pesos:
 
 ; ===== LAS DIECISEIS CLASES DE CADA OBJETO, que pone el autor y mira HASAT (solo en la version 2) =====
 DATA_clases_de_objetos:
-; 0: la 11
-; 1: la 12, la 13
-; 2: la 1, la 11, la 12
-; 3: la 2, la 11, la 13
-; 4: la 2
-; 5: la 8, la 9, la 12
-; 6: la 8, la 9, la 11, la 13
-; 7: la 11, la 12, la 13
-; 8: la 12
-; 9: la 0
-; 10: la 0
-; 11: la 0
-; 12: la 0
-; 13: la 0
-; 14: la 0
-; 15: la 0
-; 16: la 0
-; 19: la 15
-; 20: la 11, la 12
-; 21: la 10, la 12
-; 22: la 10, la 11, la 12
-; 23: la 8, la 9, la 13
-; 24: la 13
-; 25: la 13
-; 26: la 11, la 12
-; 28: la 2, la 12
-; 29: la 2, la 11, la 13
-; 30: la 11, la 12
-; 31: la 11, la 12
-; 32: la 11, la 12
-; 33: la 11, la 12
-; 34: la 12
-; 35: la 12
-; 36: la 1, la 2, la 11, la 12, la 14
-; 37: la 1, la 2, la 11, la 12, la 14
-; 38: la 1, la 2, la 11, la 12, la 14
-; 39: la 1, la 2, la 11, la 12, la 14
-; 48: la 1, la 12, la 15
+; 0: la 3
+; 1: la 4, la 5
+; 2: la 3, la 4, la 9
+; 3: la 3, la 5, la 10
+; 4: la 10
+; 5: la 0, la 1, la 4
+; 6: la 0, la 1, la 3, la 5
+; 7: la 3, la 4, la 5
+; 8: la 4
+; 9: la 8
+; 10: la 8
+; 11: la 8
+; 12: la 8
+; 13: la 8
+; 14: la 8
+; 15: la 8
+; 16: la 8
+; 19: la 7
+; 20: la 3, la 4
+; 21: la 2, la 4
+; 22: la 2, la 3, la 4
+; 23: la 0, la 1, la 5
+; 24: la 5
+; 25: la 5
+; 26: la 3, la 4
+; 28: la 4, la 10
+; 29: la 3, la 5, la 10
+; 30: la 3, la 4
+; 31: la 3, la 4
+; 32: la 3, la 4
+; 33: la 3, la 4
+; 34: la 4
+; 35: la 4
+; 36: la 3, la 4, la 6, la 9, la 10
+; 37: la 3, la 4, la 6, la 9, la 10
+; 38: la 3, la 4, la 6, la 9, la 10
+; 39: la 3, la 4, la 6, la 9, la 10
+; 48: la 4, la 7, la 9
 	defb 008h,000h	; 3df7
 	defb 030h,000h	; 3df9
 	defb 018h,002h	; 3dfb
