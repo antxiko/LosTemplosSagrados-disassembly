@@ -1,0 +1,51 @@
+B 0x9000 ===== BUSCA LA RAM =====
+B 0x9000 El cargador lo copia aqui y lo llama. Busca en que ranura hay RAM para las paginas 0 y 1 y apunta tres
+B 0x9000 direcciones: las ranuras del BASIC (0xE040), las de toda la RAM (0xE03F) y las subranuras (0xE03E). Sabe de ranuras ampliadas.
+L 0x9000 busca_ram
+L 0x9011 prueba_pagina0
+L 0x901e prueba_sub0
+L 0x9043 busca_pagina1
+L 0x9048 prueba_pagina1
+L 0x9056 prueba_sub1
+L 0x907f apunta
+9001 las ranuras de ahora
+9004 las guarda en A'
+9006 la de la pagina 2, que no se toca
+900b las paginas 0 y 1, en la ranura 0
+900e una direccion de la pagina 0
+9011 la ranura siguiente
+9015 le da la vuelta a un byte
+9018 cambia?
+901a si: hay RAM
+901c la subranura
+901f esa ranura, en la pagina 3
+9023 con la de siempre en la 2
+9026 el registro de subranuras se lee al reves
+902a la subranura, para las paginas 0 y 1
+9031 vuelve a la configuracion de prueba
+9033 y prueba otra vez
+9038 aqui si
+903a la siguiente
+903c cuatro
+9040 ninguna: otra ranura
+9043 para empezar en la misma ranura
+9045 una direccion de la pagina 1
+9048 la ranura siguiente
+904d le da la vuelta a un byte
+9050 cambia?
+9052 si: hay RAM
+9054 la subranura
+9057 esa ranura, en la pagina 3
+905d con la de siempre en la 2
+9064 la subranura, para la pagina 1
+906b vuelve a la configuracion de prueba
+9072 aqui si
+9075 de cuatro en cuatro: son los bits 2 y 3
+9078 cuatro
+907c ninguna: otra ranura
+907f las del BASIC
+9080 las guarda
+9083 vuelve a ellas
+9086 las de toda la RAM
+908d y las subranuras
+D 0x9091 0x909c sobran Once bytes que no se copian

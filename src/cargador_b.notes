@@ -1,0 +1,121 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0xd500 ===== EL CARGADOR =====
+B 0xd500 BLOAD lo arranca. Busca la RAM, lee de la cinta cuatro bloques con el formato y la velocidad que tenian los del Spectrum, y salta al juego.
+L 0xd500 carga_el_juego
+L 0xd57b al_juego
+L 0xd57e lee_un_bloque DE bytes a IX. Como la rutina de la ROM del Spectrum, con el oido en el PSG
+L 0xd59f busca_el_tono
+L 0xd5b3 oye_el_tono
+L 0xd5c2 espera_el_corte
+L 0xd5d8 guarda_el_byte
+L 0xd5e0 mira_la_marca
+L 0xd5ea otro_byte
+L 0xd5ec cuenta_uno
+L 0xd5f0 un_byte
+L 0xd5f2 un_bit
+L 0xd60b dos_cambios
+L 0xd60f un_cambio Cuenta en B lo que tarda en cambiar la senal
+L 0xd615 mira_la_cinta
+L 0xd632 acaba_el_bloque
+L 0xd641 pinta_la_pantalla Pasa C columnas y B filas de la pantalla del Spectrum que hay en HL a la VRAM
+L 0xd664 una_fila
+L 0xd66c una_casilla
+L 0xd66f una_linea
+L 0xd687 otro_tercio
+L 0xd68f fila_hecha
+L 0xd6b7 una_fila_de_colores
+L 0xd6bf un_color
+L 0xd6dd ocho_lineas
+D 0xd6f3 0xd6f5 donde_empieza La direccion de la pantalla, sin el bit alto
+F 0xd6f3 w1
+D 0xd6f5 0xd6fd tintas_msx Los ocho colores del Spectrum, para la tinta: 1, 4, 6, 13, 2, 7, 10 y 15
+F 0xd6f5 8
+D 0xd6fd 0xd705 papeles_msx Y para el papel
+F 0xd6fd 8
+C 0xd501 el programa que busca la RAM
+C 0xd504 a 0x9000
+C 0xd50f las ranuras con toda la RAM
+C 0xd514 y las subranuras
+C 0xd51a la pantalla, a donde esta en el Spectrum
+C 0xd51e 6.912 bytes
+C 0xd521 la lee
+C 0xd524 y la pasa a la VRAM
+C 0xd527 24 filas
+C 0xd529 de 32 columnas
+C 0xd52e la base de datos
+C 0xd532 cuanto ocupa
+C 0xd538 los dibujos. MAL: es la direccion de los de la primera parte. Estos van en 0x833C, y asi el juego no los encuentra
+C 0xd53c cuanto ocupan
+C 0xd542 el interprete
+C 0xd546 cuanto ocupa
+C 0xd54c las ranuras con toda la RAM
+C 0xd552 y las del BASIC
+C 0xd558 las subranuras
+C 0xd55c se queda escrito?
+C 0xd563 si: hay ranura ampliada
+C 0xd565 en 0xD025, que es el im 2 del interprete, dos nop
+C 0xd56b en 0x0038, un salto a 0x009F
+C 0xd576 donde hay un ret
+C 0xd57e la marca de los bloques: cero
+C 0xd57f leer, no comprobar
+C 0xd581 al volver, 0xD632
+C 0xd586 el registro 7 del PSG
+C 0xd58e arranca el motor
+C 0xd592 el registro 14, por donde entra la cinta
+C 0xd597 aparta la marca y el acarreo
+C 0xd59b el color del borde
+C 0xd59f busca un cambio
+C 0xd5a4 espera un poco
+C 0xd5ae dos cambios mas
+C 0xd5b3 256 pulsos largos seguidos
+C 0xd5c2 y dos cortos: el final del tono
+C 0xd5d2 la suma de comprobacion
+C 0xd5db a la memoria
+C 0xd5e2 no es la que se esperaba?
+C 0xd5f0 un uno que avisa cuando salgan los ocho bits
+C 0xd5f2 dos cambios
+C 0xd5f6 largo o corto?
+C 0xd600 lo suma
+C 0xd603 quedan?
+C 0xd607 la suma tiene que dar cero
+C 0xd60f una espera
+C 0xd61a el bit 7 del registro 14
+C 0xd626 un color al azar
+C 0xd62a para el borde
+C 0xd634 para el motor
+C 0xd638 el borde, negro
+C 0xd642 la direccion de los puntos
+C 0xd654 para escribir
+C 0xd664 la direccion de la VRAM
+C 0xd670 a la VRAM
+C 0xd672 la linea de abajo
+C 0xd67d la ultima fila del tercio?
+C 0xd681 la fila siguiente
+C 0xd69a los colores, 0x2000 mas arriba
+C 0xd6b2 los del Spectrum, en 0x5800
+C 0xd6c1 la tinta
+C 0xd6c7 su color del MSX
+C 0xd6cf el papel
+C 0xd6d5 el suyo
+C 0xd6db ocho lineas
+C 0xd6dd a la VRAM
+C 0xd6ed 256 bytes mas alla
+C 0xd50a copia 145 bytes
+C 0xd52b pasa C columnas y B filas de la pantalla del Spectrum que hay en HL a la VRAM
+C 0xd535 DE bytes a IX
+C 0xd53f DE bytes a IX
+C 0xd549 DE bytes a IX
+C 0xd588 el registro del PSG
+C 0xd58c su valor
+C 0xd594 el registro del PSG
+C 0xd5c4 cuenta en B lo que tarda en cambiar la senal
+C 0xd5ce cuenta en B lo que tarda en cambiar la senal
+C 0xd60b cuenta en B lo que tarda en cambiar la senal
+C 0xd62e la direccion de la VRAM
+C 0xd63a la direccion de la VRAM
+C 0xd63e la direccion de la VRAM
+C 0xd667 la direccion de la VRAM
+C 0xd6ba la direccion de la VRAM
+C 0xd6bd la direccion de la VRAM
+L 0xd5a7 busca_el_tono_1
+L 0xd611 un_cambio_1

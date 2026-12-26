@@ -1,0 +1,2 @@
+0xD500  # BLOAD ,R
+0xD632  # lee_un_bloque lo deja en la pila

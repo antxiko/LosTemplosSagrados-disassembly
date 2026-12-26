@@ -1,0 +1,81 @@
+{
+ "version": [
+  1,
+  21
+ ],
+ "blocks": [
+  {
+   "id": 53,
+   "head": "5453582e5249505045522020202020200d0000006d616b655453582076302e3862",
+   "info": "META TSX.RIPPER = makeTSX v0.8b"
+  },
+  {
+   "id": 53,
+   "head": "5453582e4c4f414420202020202020200900000052554e224341533a22",
+   "info": "META TSX.LOAD = RUN\"CAS:\""
+  },
+  {
+   "id": 53,
+   "head": "544f5345432e4e414d452020202020206100000043692d552d5468616e205472696c6f6779204949202d204c6f732054656d706c6f73205361677261646f7320283139393129284176656e7475726173204144292845532928536964652041295b215d5b52554e274341532d275d5b76302e38625d",
+   "info": "META TOSEC.NAME = Ci-U-Than Trilogy II - Los Templos Sagrados (1991)(Aventuras AD)(ES)(Side A)[!][RUN'CAS-'][v0.8b]"
+  },
+  {
+   "id": 50,
+   "head": "790009003443692d552d5468616e205472696c6f6779204949202d204c6f732054656d706c6f73205361677261646f73202873696465204129010744696e616d6963020c4176656e747572617320414403043139393104026573050467616d65060831353030207074730705747572626f0808426f782063617365",
+   "info": "ARCHIVE 0x00=Ci-U-Than Trilogy II - Los Templos Sagrados (side A) | 0x01=Dinamic | 0x02=Aventuras AD | 0x03=1991 | 0x04=es | 0x05=game | 0x06=1500 pts | 0x07=turbo | 0x08=Box case"
+  },
+  {
+   "id": 75,
+   "head": "4c04d902ff77b205d9022454",
+   "info": "KCS  pause=1100ms pilot=30719x729T bit0=1458T bit1=729T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "eaeaeaeaeaeaeaeaeaea6c6f61646572"
+  },
+  {
+   "id": 75,
+   "head": "8806d902ff1db205d9022454",
+   "info": "KCS  pause=1672ms pilot=7679x729T bit0=1458T bit1=729T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "cargador"
+  },
+  {
+   "id": 75,
+   "head": "6404d902ff77b205d9022454",
+   "info": "KCS  pause=1124ms pilot=30719x729T bit0=1458T bit1=729T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "pone": "d0d0d0d0d0d0d0d0d0d06c6f61646572"
+  },
+  {
+   "id": 75,
+   "head": "b437d902ff1db205d9022454",
+   "info": "KCS  pause=14260ms pilot=7679x729T bit0=1458T bit1=729T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb",
+   "que": "fichero",
+   "direcciones": [
+    54528,
+    55200,
+    54528
+   ]
+  },
+  {
+   "id": 16,
+   "head": "1312",
+   "info": "STANDARD pause=4627ms",
+   "que": "rapido"
+  },
+  {
+   "id": 16,
+   "head": "5d16",
+   "info": "STANDARD pause=5725ms",
+   "que": "rapido"
+  },
+  {
+   "id": 16,
+   "head": "dd12",
+   "info": "STANDARD pause=4829ms",
+   "que": "rapido"
+  },
+  {
+   "id": 16,
+   "head": "0000",
+   "info": "STANDARD pause=0ms",
+   "que": "rapido"
+  }
+ ]
+}
